@@ -1,12 +1,18 @@
 {
   "users": {
     "rizz": {
-      "pass": "97a93d89ee309f92:19e93648fbbad1382704e9cccc03329b46c0e67843c3f342ac8d212b10a3f30f",
+      "pass": "d957a01c3781ddf8:c8d56342622456e60439bfa7ecbc26b4b4cfbc0c8f74f178d2354580407ea733",
       "role": "admin",
       "max": 9999,
-      "created": 1796460659309
+      "created": 1796460659731
     }
   },
-  "entries": [],
+  "entries": [
+    {
+      "id": "120363408893263957@newsletter",
+      "owner": "rizz",
+      "at": 1796460749629
+    }
+  ],
   "announcements": []
 }
