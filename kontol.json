@@ -1,3 +1,12 @@
-[
-  "120363408893263957@newsletter"
-]
+{
+  "users": {
+    "rizz": {
+      "pass": "c59de0b9e361e049:6cd361cacc9f404350d65066f1f6381ca0ca0df89daf71b0203649be8a29d064",
+      "role": "admin",
+      "max": 9999,
+      "created": 1796460776165
+    }
+  },
+  "entries": [],
+  "announcements": []
+}
